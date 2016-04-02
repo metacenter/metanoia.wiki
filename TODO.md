@@ -1,6 +1,4 @@
-# TODO
-
-##To do
+#To do
 
 Things to do in near future:
 
@@ -28,7 +26,7 @@ Things to do in near future:
 
  * DPMS (Display Power Management Signaling)
 
-## Ideas
+# Ideas
 
 Things to do in distant future:
 
